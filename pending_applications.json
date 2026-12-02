@@ -1,13 +1,5 @@
 {
-  "generated_at": "2026-11-30 13:31:04",
-  "target_date": "2026-11-30",
-  "applications": [
-    {
-      "title": "シャーロームＳ 202",
-      "power_on": "2026-12-01",
-      "power_off": "2026-12-31",
-      "chiten_code": "026785301",
-      "hosoku1": "02020"
-    }
-  ]
+  "generated_at": "2026-12-03 03:31:23",
+  "target_date": "2026-12-03",
+  "applications": []
 }
